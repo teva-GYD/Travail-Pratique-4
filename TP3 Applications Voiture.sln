@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TP3 Applications Voiture", "TP3 Applications Voiture\TP3 Applications Voiture.csproj", "{0494F625-C961-4E03-8218-469AC7B9DCE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TP#Voiture.Tests", "TP#Voiture.Tests\TP#Voiture.Tests.csproj", "{73B55444-97A5-49F8-9269-E08AE9991A93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0494F625-C961-4E03-8218-469AC7B9DCE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0494F625-C961-4E03-8218-469AC7B9DCE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0494F625-C961-4E03-8218-469AC7B9DCE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0494F625-C961-4E03-8218-469AC7B9DCE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73B55444-97A5-49F8-9269-E08AE9991A93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73B55444-97A5-49F8-9269-E08AE9991A93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73B55444-97A5-49F8-9269-E08AE9991A93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73B55444-97A5-49F8-9269-E08AE9991A93}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6DE260D0-7D81-4718-AA46-29ECB6E5BD4C}
+	EndGlobalSection
+EndGlobal
